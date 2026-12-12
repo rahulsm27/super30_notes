@@ -1,4 +1,15 @@
+
 # Super30_notes
 Notes for super30 class
 
-## Comipler vs Interpretor
+
+
+## 1st class Introduction
+
+Compiler vs Interpreter 
+Setting up VS code
+UV setup
+venv setup
+git setup
+
+

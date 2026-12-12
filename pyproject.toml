@@ -7,7 +7,9 @@ authors = [
     { name = "Rahul Mahajan", email = "rahulsm.27@gmail.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "streamlit>=1.68.0",
+]
 
 [project.scripts]
 super30-notes = "super30_notes:main"
